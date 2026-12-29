@@ -1,0 +1,11 @@
+interface:
+  display_name: "软件开发与精准交付"
+  short_description: "实现功能、修复缺陷、复用前端组件，并实测关键流程与界面交互"
+  default_prompt: "使用 $software-development 在当前仓库完成需求实现、缺陷修复或界面优化，保持改动最小、代码可读并完成真实验证。"
+policy:
+  products:
+    - chatgpt
+    - codex
+    - api
+    - atlas
+  allow_implicit_invocation: true
