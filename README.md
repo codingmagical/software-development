@@ -35,7 +35,7 @@ if ($LASTEXITCODE) { throw '克隆失败，请检查网络和仓库访问权限'
 Get-Item -LiteralPath (Join-Path $target 'SKILL.md')
 ```
 
-在新的 Codex 会话中输入 `$software-development` 检查能否选中技能。也可以在项目的 `AGENTS.md` 中写明调用条件，。
+在新的 Codex 会话中输入 `$software-development` 检查能否选中技能。也可以在项目的 `AGENTS.md` 中写明调用条件。
 
 > 每次开发、修改或修复 Web 前端功能时，必须在编码前自动调用 `$software-development`，并遵循其组件复用与验证流程。
 
