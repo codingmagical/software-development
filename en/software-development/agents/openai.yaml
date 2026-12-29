@@ -1,0 +1,11 @@
+interface:
+  display_name: "Software Development"
+  short_description: "Build features, fix bugs, and verify real user workflows"
+  default_prompt: "Use $software-development to implement a focused change in this repository and verify the affected behavior."
+policy:
+  products:
+    - chatgpt
+    - codex
+    - api
+    - atlas
+  allow_implicit_invocation: true

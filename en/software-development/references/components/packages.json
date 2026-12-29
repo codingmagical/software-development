@@ -1,0 +1,303 @@
+{
+  "platform": "win32-x64",
+  "packages": {
+    "@date-fns/tz": {
+      "version": "1.5.0",
+      "archive": "offline/dependencies/date-fns-tz-1.5.0.tgz"
+    },
+    "@daypicker/react": {
+      "version": "10.0.3",
+      "archive": "DayPicker/daypicker-react-10.0.3.tgz",
+      "library": "DayPicker",
+      "folder": "DayPicker/react"
+    },
+    "@dnd-kit/abstract": {
+      "version": "0.5.4",
+      "archive": "offline/dependencies/dnd-kit-abstract-0.5.4.tgz"
+    },
+    "@dnd-kit/collision": {
+      "version": "0.5.4",
+      "archive": "offline/dependencies/dnd-kit-collision-0.5.4.tgz"
+    },
+    "@dnd-kit/dom": {
+      "version": "0.5.4",
+      "archive": "offline/dependencies/dnd-kit-dom-0.5.4.tgz"
+    },
+    "@dnd-kit/geometry": {
+      "version": "0.5.4",
+      "archive": "offline/dependencies/dnd-kit-geometry-0.5.4.tgz"
+    },
+    "@dnd-kit/helpers": {
+      "version": "0.5.4",
+      "archive": "dnd kit/dnd-kit-helpers-0.5.4.tgz",
+      "library": "dnd kit",
+      "folder": "dnd kit/helpers"
+    },
+    "@dnd-kit/react": {
+      "version": "0.5.4",
+      "archive": "dnd kit/dnd-kit-react-0.5.4.tgz",
+      "library": "dnd kit",
+      "folder": "dnd kit/react"
+    },
+    "@dnd-kit/state": {
+      "version": "0.5.4",
+      "archive": "offline/dependencies/dnd-kit-state-0.5.4.tgz"
+    },
+    "@esbuild/win32-x64": {
+      "version": "0.28.2",
+      "archive": "offline/dependencies/esbuild-win32-x64-0.28.2.tgz"
+    },
+    "@floating-ui/core": {
+      "version": "1.8.1",
+      "archive": "offline/dependencies/floating-ui-core-1.8.1.tgz"
+    },
+    "@floating-ui/dom": {
+      "version": "1.8.1",
+      "archive": "offline/dependencies/floating-ui-dom-1.8.1.tgz"
+    },
+    "@floating-ui/react": {
+      "version": "0.27.20",
+      "archive": "Floating UI/floating-ui-react-0.27.20.tgz",
+      "library": "Floating UI",
+      "folder": "Floating UI/react"
+    },
+    "@floating-ui/react-dom": {
+      "version": "2.1.10",
+      "archive": "offline/dependencies/floating-ui-react-dom-2.1.10.tgz"
+    },
+    "@floating-ui/utils": {
+      "version": "0.2.13",
+      "archive": "offline/dependencies/floating-ui-utils-0.2.13.tgz"
+    },
+    "@number-flow/react": {
+      "version": "0.6.2",
+      "archive": "NumberFlow/number-flow-react-0.6.2.tgz",
+      "library": "NumberFlow",
+      "folder": "NumberFlow/react"
+    },
+    "@preact/signals-core": {
+      "version": "1.15.0",
+      "archive": "offline/dependencies/preact-signals-core-1.15.0.tgz"
+    },
+    "@radix-ui/react-compose-refs": {
+      "version": "1.1.7",
+      "archive": "offline/dependencies/radix-ui-react-compose-refs-1.1.7.tgz"
+    },
+    "@radix-ui/react-context": {
+      "version": "1.3.2",
+      "archive": "offline/dependencies/radix-ui-react-context-1.3.2.tgz"
+    },
+    "@radix-ui/react-dialog": {
+      "version": "1.3.7",
+      "archive": "offline/dependencies/radix-ui-react-dialog-1.3.7.tgz"
+    },
+    "@radix-ui/react-dismissable-layer": {
+      "version": "1.3.0",
+      "archive": "offline/dependencies/radix-ui-react-dismissable-layer-1.3.0.tgz"
+    },
+    "@radix-ui/react-focus-guards": {
+      "version": "1.2.3",
+      "archive": "offline/dependencies/radix-ui-react-focus-guards-1.2.3.tgz"
+    },
+    "@radix-ui/react-focus-scope": {
+      "version": "1.4.0",
+      "archive": "offline/dependencies/radix-ui-react-focus-scope-1.4.0.tgz"
+    },
+    "@radix-ui/react-id": {
+      "version": "1.1.8",
+      "archive": "offline/dependencies/radix-ui-react-id-1.1.8.tgz"
+    },
+    "@radix-ui/react-portal": {
+      "version": "1.3.2",
+      "archive": "offline/dependencies/radix-ui-react-portal-1.3.2.tgz"
+    },
+    "@radix-ui/react-presence": {
+      "version": "1.1.16",
+      "archive": "offline/dependencies/radix-ui-react-presence-1.1.16.tgz"
+    },
+    "@radix-ui/react-primitive": {
+      "version": "2.2.5",
+      "archive": "offline/dependencies/radix-ui-react-primitive-2.2.5.tgz"
+    },
+    "@radix-ui/react-slot": {
+      "version": "1.5.5",
+      "archive": "offline/dependencies/radix-ui-react-slot-1.5.5.tgz"
+    },
+    "@radix-ui/react-use-callback-ref": {
+      "version": "1.1.8",
+      "archive": "offline/dependencies/radix-ui-react-use-callback-ref-1.1.8.tgz"
+    },
+    "@radix-ui/react-use-controllable-state": {
+      "version": "1.3.5",
+      "archive": "offline/dependencies/radix-ui-react-use-controllable-state-1.3.5.tgz"
+    },
+    "@radix-ui/react-use-effect-event": {
+      "version": "0.0.8",
+      "archive": "offline/dependencies/radix-ui-react-use-effect-event-0.0.8.tgz"
+    },
+    "@radix-ui/react-use-layout-effect": {
+      "version": "1.1.7",
+      "archive": "offline/dependencies/radix-ui-react-use-layout-effect-1.1.7.tgz"
+    },
+    "@radix-ui/utils": {
+      "version": "0.0.7",
+      "archive": "offline/dependencies/radix-ui-utils-0.0.7.tgz"
+    },
+    "@tanstack/react-store": {
+      "version": "0.11.4",
+      "archive": "offline/dependencies/tanstack-react-store-0.11.4.tgz"
+    },
+    "@tanstack/react-table": {
+      "version": "9.3.8",
+      "archive": "TanStack Table/tanstack-react-table-9.3.8.tgz",
+      "library": "TanStack Table",
+      "folder": "TanStack Table/react-table"
+    },
+    "@tanstack/store": {
+      "version": "0.11.3",
+      "archive": "offline/dependencies/tanstack-store-0.11.3.tgz"
+    },
+    "@tanstack/table-core": {
+      "version": "9.3.8",
+      "archive": "offline/dependencies/tanstack-table-core-9.3.8.tgz"
+    },
+    "@types/react": {
+      "version": "19.3.4",
+      "archive": "offline/dependencies/types-react-19.3.4.tgz"
+    },
+    "@types/react-dom": {
+      "version": "19.3.0",
+      "archive": "offline/dependencies/types-react-dom-19.3.0.tgz"
+    },
+    "@typescript/typescript-win32-x64": {
+      "version": "7.1.2",
+      "archive": "offline/dependencies/typescript-typescript-win32-x64-7.1.2.tgz"
+    },
+    "attr-accept": {
+      "version": "4.0.1",
+      "archive": "offline/dependencies/attr-accept-4.0.1.tgz"
+    },
+    "cmdk": {
+      "version": "1.1.1",
+      "archive": "cmdk/cmdk-1.1.1.tgz",
+      "library": "cmdk",
+      "folder": "cmdk/cmdk"
+    },
+    "csstype": {
+      "version": "3.2.4",
+      "archive": "offline/dependencies/csstype-3.2.4.tgz"
+    },
+    "date-fns": {
+      "version": "4.4.0",
+      "archive": "offline/dependencies/date-fns-4.4.0.tgz"
+    },
+    "detect-node-es": {
+      "version": "1.1.0",
+      "archive": "offline/dependencies/detect-node-es-1.1.0.tgz"
+    },
+    "embla-carousel": {
+      "version": "8.6.0",
+      "archive": "offline/dependencies/embla-carousel-8.6.0.tgz"
+    },
+    "embla-carousel-react": {
+      "version": "8.6.0",
+      "archive": "Embla Carousel/embla-carousel-react-8.6.0.tgz",
+      "library": "Embla Carousel",
+      "folder": "Embla Carousel/embla-carousel-react"
+    },
+    "embla-carousel-reactive-utils": {
+      "version": "8.6.0",
+      "archive": "offline/dependencies/embla-carousel-reactive-utils-8.6.0.tgz"
+    },
+    "esbuild": {
+      "version": "0.28.2",
+      "archive": "offline/dependencies/esbuild-0.28.2.tgz"
+    },
+    "esm-env": {
+      "version": "1.2.2",
+      "archive": "offline/dependencies/esm-env-1.2.2.tgz"
+    },
+    "file-selector": {
+      "version": "5.0.3",
+      "archive": "offline/dependencies/file-selector-5.0.3.tgz"
+    },
+    "get-nonce": {
+      "version": "1.0.1",
+      "archive": "offline/dependencies/get-nonce-1.0.1.tgz"
+    },
+    "input-otp": {
+      "version": "1.5.0",
+      "archive": "Input OTP/input-otp-1.5.0.tgz",
+      "library": "Input OTP",
+      "folder": "Input OTP/input-otp"
+    },
+    "number-flow": {
+      "version": "0.6.2",
+      "archive": "offline/dependencies/number-flow-0.6.2.tgz"
+    },
+    "react": {
+      "version": "19.3.1",
+      "archive": "offline/dependencies/react-19.3.1.tgz"
+    },
+    "react-day-picker": {
+      "version": "10.0.3",
+      "archive": "offline/dependencies/react-day-picker-10.0.3.tgz"
+    },
+    "react-dom": {
+      "version": "19.3.1",
+      "archive": "offline/dependencies/react-dom-19.3.1.tgz"
+    },
+    "react-dropzone": {
+      "version": "20.2.3",
+      "archive": "React Dropzone/react-dropzone-20.2.3.tgz",
+      "library": "React Dropzone",
+      "folder": "React Dropzone/react-dropzone"
+    },
+    "react-remove-scroll": {
+      "version": "2.7.2",
+      "archive": "offline/dependencies/react-remove-scroll-2.7.2.tgz"
+    },
+    "react-remove-scroll-bar": {
+      "version": "2.3.9",
+      "archive": "offline/dependencies/react-remove-scroll-bar-2.3.9.tgz"
+    },
+    "react-style-singleton": {
+      "version": "2.2.3",
+      "archive": "offline/dependencies/react-style-singleton-2.2.3.tgz"
+    },
+    "scheduler": {
+      "version": "0.28.0",
+      "archive": "offline/dependencies/scheduler-0.28.0.tgz"
+    },
+    "sonner": {
+      "version": "2.0.8",
+      "archive": "Sonner/sonner-2.0.8.tgz",
+      "library": "Sonner",
+      "folder": "Sonner/sonner"
+    },
+    "tabbable": {
+      "version": "6.5.3",
+      "archive": "offline/dependencies/tabbable-6.5.3.tgz"
+    },
+    "tslib": {
+      "version": "2.9.1",
+      "archive": "offline/dependencies/tslib-2.9.1.tgz"
+    },
+    "typescript": {
+      "version": "7.1.2",
+      "archive": "offline/dependencies/typescript-7.1.2.tgz"
+    },
+    "use-callback-ref": {
+      "version": "1.3.3",
+      "archive": "offline/dependencies/use-callback-ref-1.3.3.tgz"
+    },
+    "use-sidecar": {
+      "version": "1.1.3",
+      "archive": "offline/dependencies/use-sidecar-1.1.3.tgz"
+    },
+    "use-sync-external-store": {
+      "version": "1.7.0",
+      "archive": "offline/dependencies/use-sync-external-store-1.7.0.tgz"
+    }
+  }
+}

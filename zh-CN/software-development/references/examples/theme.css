@@ -1,0 +1,29 @@
+/* Sample selectors only. Map these variables to existing semantic tokens.
+   Scope under the app's feature wrapper, including the portal theme root. */
+.metric-note, .reuse-demo dialog {
+  background:var(--surface); color:var(--ink); padding:var(--space);
+  border:1px solid var(--line); border-radius:var(--radius);
+  font:inherit;
+}
+.metric-note {z-index:var(--popover-layer)}
+.reuse-demo dialog {width:min(28rem, calc(100vw - 2rem)); max-height:80dvh; overflow:auto}
+.reuse-demo [cmdk-item] {cursor:pointer; padding:var(--space)}
+.reuse-demo [cmdk-item][data-selected="true"] {background:var(--highlight); color:var(--ink)}
+.reuse-demo :focus-visible, .metric-note :focus-visible, .code-slots [data-active="true"] {
+  outline:2px solid var(--accent); outline-offset:2px;
+}
+.code-slots {display:flex; gap:calc(var(--space) / 2)}
+.code-slots span {
+  display:grid; place-items:center; width:clamp(1.8rem, 10vw, 2.6rem);
+  min-height:2.75rem; border:1px solid var(--line); border-radius:var(--radius);
+  font-variant-numeric:tabular-nums;
+}
+.reuse-demo .rdp-root {
+  --rdp-accent-color:var(--accent);
+  --rdp-accent-background-color:var(--highlight);
+  --rdp-day-width:min(44px, calc((100vw - 48px) / 7));
+  --rdp-day_button-width:calc(var(--rdp-day-width) - 2px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reuse-demo [cmdk-item] {transition:background-color var(--fast) ease-out}
+}
